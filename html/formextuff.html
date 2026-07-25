@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>Complex form</h2>
+
+    <form action="">
+      <fieldset>
+        <legend>Personal info:</legend>
+        <label for="name">Name</label>
+        <input type="text" name="name" id="name" />
+
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" />
+
+        <label for="phone">Phone no</label>
+        <input
+          type="tel"
+          name="phone"
+          id="phone"
+          required
+          pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+        />
+
+        <label for="date">dob:</label>
+        <input type="date" name="date" id="date" />
+
+        <label for="">gender:</label>
+
+        <label for="pick">male</label>
+        <input type="radio" name="gender" id="pick" />
+
+        <label for="pick1">female</label>
+        <input type="radio" name="gender" id="pick1" />
+
+        <br />
+
+        <label for="country">choose country</label>
+        <select name="country" id="country">
+          <option value="india">India</option>
+          <option value="australia">Austarlia</option>
+          <option value="america">America</option>
+        </select>
+      </fieldset>
+
+      <fieldset>
+        <legend>Address</legend>
+
+        <label for="street">street</label>
+        <input type="text" id="street" name="street" />
+
+        <label for="street">city</label>
+        <input type="text" id="street" name="street" />
+
+        <label for="street">state</label>
+        <input type="text" id="street" name="street" />
+
+        <label for="zip">zipcode</label>
+        <input type="text" name="zip" id="zip" />
+      </fieldset>
+
+      <fieldset>
+        <legend>other information</legend>
+        <label for="other">comment</label>
+        <textarea name="other" id="other" cols="30" rows="10">
+enter additional information</textarea
+        >
+
+        <label for="term">i agree to the term</label>
+        <input type="checkbox" name="term" id="term" />
+      </fieldset>
+
+      <input type="button" value="submit" />
+    </form>
+  </body>
+</html>
